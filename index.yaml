@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  my-nginx:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-05-27T05:58:59.465863498Z"
+    description: This chart is for demonstrating how helm works
+    digest: 9106b0406f084485ca105734e7ea117ea68691e69e761e0bde8d3130152c17ba
+    name: my-nginx
+    type: application
+    urls:
+    - my-nginx-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-05-27T05:58:59.465448192Z"
